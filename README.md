@@ -3,7 +3,7 @@
 ### 🎓 [3rd Year/Bachelor of Science in Information Technology] Student
 I am an Information Technology student focused on solving real-world problems by building scalable applications.
 
-* 🔭 Currently focusing on **[Your Current Study]**
+* 🔭 Currently focusing on 
 * 🏗️ Exploring **System Design, APIs, and Cloud**
 
 ---

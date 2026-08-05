@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-### 🎓 [3rd Year/Bachelor of Science in Information Technology] Student
+### 🎓 [4th Year/Bachelor of Science in Information Technology] Student
 I am an Information Technology student focused on solving real-world problems by building scalable applications.
 
 * 🔭 Currently focusing on 
@@ -9,9 +9,9 @@ I am an Information Technology student focused on solving real-world problems by
 ---
 
 ### 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](YOUR_LINK)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINK)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/chingchong300)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/louisneolok/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](louisneolok@gmail.com)
 
 
 ### 💻 Tech Stack and Tools:
